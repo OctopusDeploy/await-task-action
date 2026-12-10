@@ -1,11 +1,6 @@
 import { InputParameters } from './input-parameters'
 import { Client, resolveSpaceId, ServerTask, ServerTaskWaiter, TaskState } from '@octopusdeploy/api-client'
 
-export interface DeploymentResult {
-  serverTaskId: string
-  environmentName: string
-}
-
 export async function waitForTask(client: Client, parameters: InputParameters): Promise<TaskState | undefined> {
   const spaceId = await resolveSpaceId(client, parameters.space)
   client.info(
