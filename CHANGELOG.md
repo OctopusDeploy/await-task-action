@@ -1,5 +1,12 @@
 # Changelog
 
+## [4.1.0](https://github.com/OctopusDeploy/github-actions/compare/await-task-action-v4.0.8...await-task-action-v4.1.0) (2026-12-10)
+
+
+### Features
+
+* **await-task-action:** move await-task-action into the monorepo ([#39](https://github.com/OctopusDeploy/github-actions/issues/39)) ([d95af37](https://github.com/OctopusDeploy/github-actions/commit/d95af3708b70c50da9b7a4f2afd3425e8705b2ee))
+
 ## [4.0.8](https://github.com/OctopusDeploy/await-task-action/compare/v4.0.7...v4.0.8) (2026-12-01)
 
 
